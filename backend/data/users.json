@@ -1,0 +1,22 @@
+[
+  {
+    "_id": "mck1cnxqo5b7h",
+    "name": "ali",
+    "email": "ali@gmail.com",
+    "password": "$2a$10$WaABN557A2u86PONBH98fOhgbUqBtnAV/By4oS9VKh5UJpNjjNCgS",
+    "role": "student",
+    "status": "active",
+    "joinDate": "2025-07-01",
+    "lastLogin": "2025-07-01T04:37:08.158Z"
+  },
+  {
+    "_id": "mck1g4b8vwh4c",
+    "name": "Hamza",
+    "email": "hamza@gmail.com",
+    "password": "$2a$10$Lw3ojEz8ldQjzsZ1S7pa/.a4slJKhDqc3b7Hiv83qgoxLUAiGzATK",
+    "role": "admin",
+    "status": "active",
+    "joinDate": "2025-07-01",
+    "lastLogin": "2025-07-01T04:39:26.299Z"
+  }
+]
